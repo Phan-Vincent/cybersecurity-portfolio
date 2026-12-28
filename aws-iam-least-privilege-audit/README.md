@@ -190,7 +190,7 @@ Each finding includes:
 
 ## Candidate Background Context
 
-I'm a pharmacy technician (CPhT) at CVS with 5+ years of experience handling PHI under HIPAA. I've seen firsthand how over-permissioned access leads to compliance incidents — whether it's a pharmacist accessing records outside their shift or a temp contractor retaining credentials after their contract ends. That same zero-trust, least-privilege mindset drives this tool.
+I'm a pharmacy technician (CPhT) at CVS with 6+ years of experience handling PHI under HIPAA. I've seen firsthand how over-permissioned access leads to compliance incidents — whether it's a pharmacist accessing records outside their shift or a temp contractor retaining credentials after their contract ends. That same zero-trust, least-privilege mindset drives this tool.
 
 I'm also a self-taught builder: I run an OpenClaw AI home lab on Apple Silicon, maintain a public GitHub project on privacy-first LLM auditing (secure key management, local encryption, input validation), and I'm starting a BS in Information Systems with Cybersecurity concentration at CSU San Bernardino in Fall 2026. My goal is a remote SOC analyst or security engineer role where I can apply this combination of hands-on healthcare compliance experience and cloud security tooling.
 

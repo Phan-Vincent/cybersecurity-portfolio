@@ -127,7 +127,7 @@ This is a **student portfolio project** built by an entry-level candidate transi
 - **Not a commercial tool** — it is intentionally scoped to demonstrate specific skills
 - **Not a live vulnerability scanner** — the CVE database is static and curated; it does not perform live CVE lookups
 - **Built for demonstration and learning** — the `--demo` mode exists specifically for safe evaluation
-- **Grounded in actual experience** — the author has 4+ years of healthcare IT exposure (HIPAA, PHI handling, least-privilege access) and runs a self-hosted security home lab
+- **Grounded in actual experience** — the author has 6+ years of healthcare IT exposure (HIPAA, PHI handling, least-privilege access) and runs a self-hosted security home lab
 
 The code is open-source and available for review, critique, and improvement. Feedback is welcome.
 
@@ -136,7 +136,7 @@ The code is open-source and available for review, critique, and improvement. Fee
 ## Author
 
 **Vincent Phan**  
-- CVS Pharmacy Technician (CPhT) — 4+ years healthcare IT/PHI exposure
+- CVS Pharmacy Technician (CPhT) — 6+ years healthcare IT/PHI exposure
 - CSU San Bernardino, BS Information Systems — Cybersecurity concentration (Fall 2026)
 - Home lab: OpenClaw AI security stack on macOS Apple Silicon
 - [GitHub Portfolio](https://github.com/Phan-Vincent)
