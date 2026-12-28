@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/Phan-Vincent/cybersecurity-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/Phan-Vincent/cybersecurity-portfolio/actions/workflows/tests.yml)
 
-**Certified Pharmacy Technician (CPhT) with four years of HIPAA-regulated PHI handling experience, now transferring to CSU San Bernardino for a BS in Information Systems — Cybersecurity concentration.** This portfolio bridges healthcare operations and defensive security: every project is grounded in real patient-data sensitivity, built with synthetic-data ethics, and documented with the kind of risk-aware judgment that SOC teams need on Day 1.
+**Certified Pharmacy Technician (CPhT) with six years of HIPAA-regulated PHI handling experience, now transferring to CSU San Bernardino for a BS in Information Systems — Cybersecurity concentration.** This portfolio bridges healthcare operations and defensive security: every project is grounded in real patient-data sensitivity, built with synthetic-data ethics, and documented with the kind of risk-aware judgment that SOC teams need on Day 1.
 
 ---
 

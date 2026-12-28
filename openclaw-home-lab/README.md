@@ -6,7 +6,7 @@
 
 This project documents a production-like security home lab running entirely on a single MacBook Pro (Apple Silicon). The lab hosts the [OpenClaw](https://github.com/openclaw/openclaw) AI gateway, 20+ automated cron jobs, health-data pipelines, cryptocurrency monitoring, research ingestion, and multi-channel alerting — all while enforcing data-privacy, least-privilege, and synthetic-data policies.
 
-**Why this matters for cybersecurity hiring managers:** Vincent Phan (the author) is a Certified Pharmacy Technician (CPhT) with four years of HIPAA-regulated PHI handling experience, now transferring into a BS Information Systems — Cybersecurity concentration at CSU San Bernardino. This lab bridges that gap: it shows hands-on systems administration, log analysis, threat detection, secret management, and incident response on a platform he actually operates daily.
+**Why this matters for cybersecurity hiring managers:** Vincent Phan (the author) is a Certified Pharmacy Technician (CPhT) with six years of HIPAA-regulated PHI handling experience, now transferring into a BS Information Systems — Cybersecurity concentration at CSU San Bernardino. This lab bridges that gap: it shows hands-on systems administration, log analysis, threat detection, secret management, and incident response on a platform he actually operates daily.
 
 ## What This Demonstrates
 

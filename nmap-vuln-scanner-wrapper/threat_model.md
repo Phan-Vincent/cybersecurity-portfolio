@@ -67,7 +67,7 @@ The bundled `sample-scan.xml` uses **plausible but non-live** version strings an
 
 ### 3.4 HIPAA-Aware Design
 
-**Rationale:** As a pharmacy technician with 4+ years of healthcare IT exposure, I am acutely aware of PHI handling requirements. This tool is explicitly scoped to **network telemetry only** (IPs, ports, banners). It:
+**Rationale:** As a pharmacy technician with 6+ years of healthcare IT exposure, I am acutely aware of PHI handling requirements. This tool is explicitly scoped to **network telemetry only** (IPs, ports, banners). It:
 - Never accepts patient data as input
 - Never stores healthcare identifiers
 - Uses synthetic data in all demonstrations

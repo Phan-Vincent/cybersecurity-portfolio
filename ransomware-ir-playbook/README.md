@@ -10,7 +10,7 @@
 
 Most ransomware playbooks are written for enterprises with a 24/7 SOC, a CISO, and a legal department. A neighborhood pharmacy has none of that — it has one IT contractor, a pharmacy manager, an exhausted staff, refrigerated insulin that *cannot* warm up, and patients who need their heart and seizure medications dispensed **tomorrow morning** regardless of what the attacker did tonight.
 
-I spent four+ years as a pharmacy technician handling PHI, insurance billing, controlled-substance workflows, and cold-chain inventory. This project applies that real operational knowledge to a security problem: **what does ransomware response actually look like when patient safety and HIPAA deadlines are both on the clock, and there's no enterprise safety net?**
+I have spent six+ years as a pharmacy technician handling PHI, insurance billing, controlled-substance workflows, and cold-chain inventory. This project applies that real operational knowledge to a security problem: **what does ransomware response actually look like when patient safety and HIPAA deadlines are both on the clock, and there's no enterprise safety net?**
 
 That intersection — real pharmacy operations + NIST-aligned IR + HIPAA breach law — is the differentiator here.
 
