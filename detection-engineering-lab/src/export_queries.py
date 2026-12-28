@@ -17,7 +17,6 @@ so a deployment would add its SIEM's field mapping as a pySigma pipeline.
 from __future__ import annotations
 
 import argparse
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -39,6 +38,19 @@ def sigma(*args: str) -> str:
     return result.stdout
 
 
+def bundle(rules, directory: str) -> str:
+    """Write rules to one multi-document YAML file, correlations last, and return its path.
+
+    pySigma must convert the rules a correlation references before the correlation itself.
+    Given a directory it can get that order wrong, depending on how the filesystem lists
+    the files, so the order is fixed here."""
+    ordered = sorted(rules, key=lambda r: (r.is_correlation, r.name))
+    path = Path(directory) / "rules.yml"
+    path.write_text("\n---\n".join(r.path.read_text(encoding="utf-8").strip() for r in ordered) + "\n",
+                    encoding="utf-8")
+    return str(path)
+
+
 def sort_stanzas(conf: str) -> str:
     """Order saved searches by title. sigma-cli emits them in directory-listing order,
     which differs between filesystems, so sorting keeps the export reproducible."""
@@ -55,18 +67,16 @@ def build() -> dict[str, str]:
     out = {}
     with tempfile.TemporaryDirectory() as tmp:
         conf = Path(tmp) / "savedsearches.conf"
-        sigma("-t", "splunk", "-f", "savedsearches", "-o", str(conf), str(RULES))
+        sigma("-t", "splunk", "-f", "savedsearches", "-o", str(conf), bundle(rules, tmp))
         out["splunk/savedsearches.conf"] = sort_stanzas(conf.read_text(encoding="utf-8"))
     for rule in sorted(rules, key=lambda r: r.name):
         if rule.level == "informational":
             continue  # building blocks: converted as part of their correlation
         # sigma-cli parses each file argument on its own, so a correlation and the base
-        # rules it references are converted together from one directory.
+        # rules it references are converted together from one file.
         with tempfile.TemporaryDirectory() as tmp:
             refs = rule.data["correlation"]["rules"] if rule.is_correlation else []
-            for path in [rule.path] + [by_ref[ref].path for ref in refs]:
-                shutil.copy(path, tmp)
-            query = sigma("-t", "esql", tmp).strip()
+            query = sigma("-t", "esql", bundle([rule] + [by_ref[ref] for ref in refs], tmp)).strip()
         out[f"esql/{rule.name}.esql"] = f"// {rule.title} ({rule.id})\n{query}\n"
     return out
 
